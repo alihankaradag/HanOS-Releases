@@ -1,0 +1,16 @@
+{
+    "version":  "2.18.0",
+    "date":  "2027-01-02",
+    "notes":  "12.8s fast boot (4.5s USB mouse, zero-stutter audio), 95% idle CPU \u0026 +3MB RAM, 125Hz direct-fb cursor, HW YUV-\u003eRGB565 camera (hw_conv=4), +8dB speaker \u0026 Montserrat TR fonts",
+    "hanos_url":  "https://github.com/alihankaradag/HanOS-Releases/releases/download/v2.18.0/hanos",
+    "hanos_sha256":  "753e2ac271d05fc38164b974cf138f89a69243f9cbf51a27e0f09a1c47c5ea57",
+    "hanos_size":  1440604,
+    "btd_url":  "https://github.com/alihankaradag/HanOS-Releases/releases/download/v2.18.0/hanos_btd",
+    "btd_sha256":  "9e1ead06f4c6df59bdb7053495d169720bbd1d3687cecfef6d1e649bd5e4bf8a",
+    "ppa_url":  "https://github.com/alihankaradag/HanOS-Releases/releases/download/v2.18.0/hanos_ppa.ko",
+    "ppa_sha256":  "896336aa81786824efc19db80dfd7e1c30b2f406875839954cda71fc00e19f1d",
+    "audio_url":  "https://github.com/alihankaradag/HanOS-Releases/releases/download/v2.18.0/hanos_audio.ko",
+    "audio_sha256":  "44f05684c1f2336696e739b0faaf31c9a25c47bc00b67cfa144c3573ca7df236",
+    "cam_url":  "https://github.com/alihankaradag/HanOS-Releases/releases/download/v2.18.0/hanos_cam.ko",
+    "cam_sha256":  "a164d528c7c8cf8f0f71830411144f27e9c8c8a42808456e9cf9bf32f270a9af"
+}

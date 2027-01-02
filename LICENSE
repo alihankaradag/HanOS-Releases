@@ -1,0 +1,26 @@
+HanOS Binary Distribution License (TR / EN)
+Copyright (c) 2026 Alihan Karadag. All Rights Reserved.
+
+--- TÜRKÇE ---
+Bu depodaki HanOS derli sistem imajları (Flash, SD kart, OTA ikilileri ve web arayüzü),
+Espressif ESP32-S31-Korvo-1 donanımı üzerinde kişisel, hobi ve eğitim amaçlı olarak
+ücretsiz indirilebilir, kurulabilir ve kullanılabilir.
+
+Yazılı izin olmadan ticari amaçla yeniden dağıtılması, satılması veya başka bir ticari
+ürünün parçası olarak paketlenmesi yasaktır.
+
+Bu yazılım "OLDUĞU GİBİ" (AS IS), herhangi bir garanti olmaksızın sunulur.
+İçerdiği açık kaynak bileşenlerin (Linux çekirdeği, OpenSBI, LVGL vb.) kendi lisans
+hükümleri saklıdır; ayrıntılar için THIRD_PARTY_NOTICES.md dosyasına bakın.
+
+--- ENGLISH ---
+The compiled HanOS system images (Flash, SD card, OTA binaries, and web portal) in this
+repository are free to download, install, and use for personal, hobbyist, and educational
+purposes on Espressif ESP32-S31-Korvo-1 hardware.
+
+Commercial redistribution, resale, or bundling into a commercial product without prior
+written permission from the author is prohibited.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+Open-source components bundled in the system images (Linux kernel, OpenSBI, LVGL, etc.)
+remain governed by their respective licenses; see THIRD_PARTY_NOTICES.md for details.
